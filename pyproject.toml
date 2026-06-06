@@ -11,7 +11,7 @@ repository = "https://github.com/sparkmicro/Ki-nTree"
 keywords = ["inventree", "kicad", "digikey", "mouser", "component", "part", "create"]
 
 [tool.poetry.dependencies]
-python = ">=3.9,<3.14"
+python = ">=3.10,<3.15"
 # digikey-api = "^1.0.0"
 digikey-api = { git = "https://github.com/hurricaneJoef/digikey-api.git", branch = "master" }
 setuptools = "^75.6.0"
@@ -21,14 +21,21 @@ inventree = "^0.23.1"
 kiutils = "^1.4.8"
 mouser = "^0.1.6"
 multiprocess = "^0.70.17"
-pyyaml = "^6.0.2"
+pyyaml = ">=6.0.3"
 validators = "^0.34.0"
 wrapt_timeout_decorator = "^1.5.1"
 cloudscraper = "^1.2.71"
+uvloop = ">=0.22.1"
+httptools = ">=0.8.0"
+cffi = ">=2.0.0"
+watchfiles = ">=1.2.0"
+pydantic = ">=2.13.4"
+markupsafe = ">=3.0.3"
+rapidfuzz = ">=3.14.5"
 
-[tool.poetry.dev-dependencies]
+[tool.poetry.group.dev.dependencies]
 invoke = "^2.0.0"
-coveralls = "^3.3.1"
+coverage = ">=7.14.1"
 
 [tool.poetry.scripts]
 kintree = 'kintree.kintree_gui:main'
